@@ -1,0 +1,27 @@
+version: "3.8"
+
+services:
+  scrapecraft:
+    build: .
+    container_name: scrapecraft-app
+    ports:
+      - "3000:3000" # Frontend
+      - "8000:8000" # API
+      - "6379:6379" # Redis
+    volumes:
+      - scrapecraft_data:/app/data
+    environment:
+      - NODE_ENV=production
+      - PYTHONPATH=/app/apps/api:/app/apps/worker
+      - DATABASE_URL=sqlite:///./data/scrapecraft.db
+      - REDIS_URL=redis://localhost:6379
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+volumes:
+  scrapecraft_data:

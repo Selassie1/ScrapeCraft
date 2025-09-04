@@ -1,0 +1,2 @@
+# ScrapeCraft API Core Package
+

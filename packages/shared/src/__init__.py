@@ -1,0 +1,2 @@
+# ScrapeCraft Shared Package
+

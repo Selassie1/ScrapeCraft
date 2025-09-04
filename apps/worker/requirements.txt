@@ -1,0 +1,32 @@
+# Task queue and Redis
+arq==0.26.3
+redis==5.0.1
+
+# Web scraping and parsing
+playwright==1.55.0
+httpx==0.28.1
+selectolax==0.3.34
+beautifulsoup4==4.13.5
+
+# DNS resolution for URL validation
+dnspython==2.7.0
+
+# Data processing (removed pandas/sqlalchemy for Python 3.13 compatibility)
+
+# Validation and serialization
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# HTTP and networking
+aiofiles==23.2.1
+python-dotenv==1.0.0
+
+# Utilities
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Development and testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+
