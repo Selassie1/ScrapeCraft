@@ -389,9 +389,6 @@ docker run -p 3000:3000 -p 8000:8000 yourusername/scrapecraft:latest
 - Update documentation
 - Follow conventional commits
 
-## 📄 License
-
-[Add your license here]
 
 ## 🆘 Support
 
